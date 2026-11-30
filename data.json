@@ -1,5 +1,5 @@
 {
-  "updated": "30/11/2026 14:23",
+  "updated": "30/11/2026 15:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -9,8 +9,8 @@
     "present_weather": 2,
     "cloud_amount": "Algo nuboso",
     "observation_time": "2026-11-30T17:10:00Z",
-    "humidity": 63,
-    "wind_speed_kmh": 20.0,
+    "humidity": 69,
+    "wind_speed_kmh": 24.0,
     "wind_direction_deg": 120,
     "visibility_m": 15000
   },
@@ -18,27 +18,27 @@
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 34.8,
+      "temperature": 35.6,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-11-30T17:00:00Z",
-      "humidity": 36,
-      "wind_speed_kmh": 9.0,
-      "wind_direction_deg": 50,
+      "observation_time": "2026-11-30T18:00:00Z",
+      "humidity": 35,
+      "wind_speed_kmh": 11.0,
+      "wind_direction_deg": 340,
       "visibility_m": 20000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 31.6,
-      "condition": "Algo nuboso",
-      "present_weather": 2,
-      "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-11-30T17:00:00Z",
-      "humidity": 46,
-      "wind_speed_kmh": 19.0,
-      "wind_direction_deg": 90,
+      "temperature": 29.9,
+      "condition": "Nuboso",
+      "present_weather": 13,
+      "cloud_amount": "Nuboso",
+      "observation_time": "2026-11-30T18:00:00Z",
+      "humidity": 53,
+      "wind_speed_kmh": 22.0,
+      "wind_direction_deg": 80,
       "visibility_m": 18000
     },
     "Sur": {
@@ -49,23 +49,23 @@
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
       "observation_time": "2026-11-30T17:10:00Z",
-      "humidity": 63,
-      "wind_speed_kmh": 20.0,
+      "humidity": 69,
+      "wind_speed_kmh": 24.0,
       "wind_direction_deg": 120,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 34.6,
+      "temperature": 34.8,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-11-30T17:00:00Z",
+      "observation_time": "2026-11-30T18:00:00Z",
       "humidity": 36,
-      "wind_speed_kmh": 7.0,
-      "wind_direction_deg": 140,
-      "visibility_m": 15000
+      "wind_speed_kmh": 6.0,
+      "wind_direction_deg": 90,
+      "visibility_m": 18000
     }
   },
   "locations": {
@@ -77,8 +77,8 @@
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
       "observation_time": "2026-11-30T17:10:00Z",
-      "humidity": 63,
-      "wind_speed_kmh": 20.0,
+      "humidity": 69,
+      "wind_speed_kmh": 24.0,
       "wind_direction_deg": 120,
       "visibility_m": 15000
     }
