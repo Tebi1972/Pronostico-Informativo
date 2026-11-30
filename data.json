@@ -1,85 +1,85 @@
 {
-  "updated": "30/11/2026 17:23",
+  "updated": "30/11/2026 18:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 27.2,
-    "condition": "Algo nuboso",
-    "present_weather": 2,
-    "cloud_amount": "Algo nuboso",
-    "observation_time": "2026-11-30T20:10:00Z",
-    "humidity": 67,
-    "wind_speed_kmh": 24.0,
-    "wind_direction_deg": 120,
+    "temperature": 26.5,
+    "condition": "Nuboso",
+    "present_weather": 13,
+    "cloud_amount": "Nuboso",
+    "observation_time": "2026-11-30T21:10:00Z",
+    "humidity": 72,
+    "wind_speed_kmh": 20.0,
+    "wind_direction_deg": 110,
     "visibility_m": 15000
   },
   "current_regions": {
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 35.2,
+      "temperature": 34.6,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-11-30T20:00:00Z",
-      "humidity": 34,
-      "wind_speed_kmh": 6.0,
-      "wind_direction_deg": 140,
-      "visibility_m": 20000
+      "observation_time": "2026-11-30T21:00:00Z",
+      "humidity": 33,
+      "wind_speed_kmh": 9.0,
+      "wind_direction_deg": 340,
+      "visibility_m": 15000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 27.7,
+      "temperature": 25.8,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-11-30T20:00:00Z",
-      "humidity": 61,
-      "wind_speed_kmh": 19.0,
-      "wind_direction_deg": 70,
+      "observation_time": "2026-11-30T21:00:00Z",
+      "humidity": 68,
+      "wind_speed_kmh": 26.0,
+      "wind_direction_deg": 90,
       "visibility_m": 18000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 27.2,
-      "condition": "Algo nuboso",
-      "present_weather": 2,
-      "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-11-30T20:10:00Z",
-      "humidity": 67,
-      "wind_speed_kmh": 24.0,
-      "wind_direction_deg": 120,
+      "temperature": 26.5,
+      "condition": "Nuboso",
+      "present_weather": 13,
+      "cloud_amount": "Nuboso",
+      "observation_time": "2026-11-30T21:10:00Z",
+      "humidity": 72,
+      "wind_speed_kmh": 20.0,
+      "wind_direction_deg": 110,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 35.4,
+      "temperature": 35.2,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-11-30T20:00:00Z",
-      "humidity": 31,
-      "wind_speed_kmh": 15.0,
-      "wind_direction_deg": 320,
-      "visibility_m": 18000
+      "observation_time": "2026-11-30T21:00:00Z",
+      "humidity": 37,
+      "wind_speed_kmh": 9.0,
+      "wind_direction_deg": 110,
+      "visibility_m": 20000
     }
   },
   "locations": {
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 27.2,
-      "condition": "Algo nuboso",
-      "present_weather": 2,
-      "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-11-30T20:10:00Z",
-      "humidity": 67,
-      "wind_speed_kmh": 24.0,
-      "wind_direction_deg": 120,
+      "temperature": 26.5,
+      "condition": "Nuboso",
+      "present_weather": 13,
+      "cloud_amount": "Nuboso",
+      "observation_time": "2026-11-30T21:10:00Z",
+      "humidity": 72,
+      "wind_speed_kmh": 20.0,
+      "wind_direction_deg": 110,
       "visibility_m": 15000
     }
   },
@@ -90,7 +90,7 @@
         {
           "date": "Lunes 30",
           "min": "16",
-          "max": "32",
+          "max": "33",
           "evening": "Algo nuboso con tormentas",
           "extended": false,
           "weather_code": "13"
@@ -98,7 +98,7 @@
         {
           "date": "Martes 01",
           "min": "17",
-          "max": "30",
+          "max": "32",
           "evening": "Nuboso con lluvias y tormentas y nieblas",
           "extended": false,
           "weather_code": "13"
@@ -143,7 +143,7 @@
         {
           "date": "Miércoles 02",
           "min": "18",
-          "max": "31",
+          "max": "28",
           "evening": "Nuboso con lluvias",
           "extended": false,
           "weather_code": "13"
@@ -172,7 +172,7 @@
         {
           "date": "Martes 01",
           "min": "20",
-          "max": "28",
+          "max": "30",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "13"
@@ -209,7 +209,7 @@
         {
           "date": "Martes 01",
           "min": "20",
-          "max": "32",
+          "max": "30",
           "evening": "Nuboso con lluvias y tormentas y nieblas",
           "extended": false,
           "weather_code": "13"
