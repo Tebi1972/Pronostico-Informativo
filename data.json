@@ -1,16 +1,16 @@
 {
-  "updated": "03/12/2026 17:23",
+  "updated": "03/12/2026 18:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 19.6,
+    "temperature": 18.8,
     "condition": "Algo nuboso",
     "present_weather": 2,
     "cloud_amount": "Algo nuboso",
-    "observation_time": "2026-12-03T20:10:00Z",
-    "humidity": 43,
-    "wind_speed_kmh": 13.0,
+    "observation_time": "2026-12-03T21:10:00Z",
+    "humidity": 51,
+    "wind_speed_kmh": 11.0,
     "wind_direction_deg": 210,
     "visibility_m": 15000
   },
@@ -18,53 +18,53 @@
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 23.6,
+      "temperature": 23.4,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-03T20:00:00Z",
+      "observation_time": "2026-12-03T21:00:00Z",
       "humidity": 30,
-      "wind_speed_kmh": 0.0,
-      "wind_direction_deg": null,
+      "wind_speed_kmh": 15.0,
+      "wind_direction_deg": 130,
       "visibility_m": 20000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 20.0,
+      "temperature": 19.0,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-03T20:00:00Z",
-      "humidity": 41,
-      "wind_speed_kmh": 22.0,
+      "observation_time": "2026-12-03T21:00:00Z",
+      "humidity": 40,
+      "wind_speed_kmh": 17.0,
       "wind_direction_deg": 220,
       "visibility_m": 18000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 19.6,
+      "temperature": 18.8,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-03T20:10:00Z",
-      "humidity": 43,
-      "wind_speed_kmh": 13.0,
+      "observation_time": "2026-12-03T21:10:00Z",
+      "humidity": 51,
+      "wind_speed_kmh": 11.0,
       "wind_direction_deg": 210,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 24.3,
+      "temperature": 23.8,
       "condition": "0",
       "present_weather": null,
       "cloud_amount": "0",
-      "observation_time": "2026-12-03T20:00:00Z",
-      "humidity": 24,
-      "wind_speed_kmh": 13.3,
-      "wind_direction_deg": 229,
+      "observation_time": "2026-12-03T21:00:00Z",
+      "humidity": 26,
+      "wind_speed_kmh": 11.2,
+      "wind_direction_deg": 218,
       "visibility_m": 18000
     }
   },
@@ -72,13 +72,13 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 19.6,
+      "temperature": 18.8,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-03T20:10:00Z",
-      "humidity": 43,
-      "wind_speed_kmh": 13.0,
+      "observation_time": "2026-12-03T21:10:00Z",
+      "humidity": 51,
+      "wind_speed_kmh": 11.0,
       "wind_direction_deg": 210,
       "visibility_m": 15000
     }
@@ -91,13 +91,13 @@
           "date": "Jueves 03",
           "min": "7",
           "max": "23",
-          "evening": "Claro y nieblas",
+          "evening": "Claro",
           "extended": false,
           "weather_code": "13"
         },
         {
           "date": "Viernes 04",
-          "min": "9",
+          "min": "11",
           "max": "27",
           "evening": "Claro",
           "extended": false,
@@ -115,7 +115,7 @@
           "date": "Domingo 06",
           "min": "17",
           "max": "31",
-          "evening": "Algo nuboso, probabilidad de precipitaciones: baja",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
           "extended": true,
           "weather_code": "13"
         }
@@ -127,7 +127,7 @@
         {
           "date": "Jueves 03",
           "min": "7",
-          "max": "25",
+          "max": "23",
           "evening": "Algo nuboso",
           "extended": false,
           "weather_code": "2"
@@ -142,7 +142,7 @@
         },
         {
           "date": "Sábado 05",
-          "min": "15",
+          "min": "13",
           "max": "31",
           "evening": "Algo nuboso",
           "extended": false,
@@ -152,7 +152,7 @@
           "date": "Domingo 06",
           "min": "17",
           "max": "32",
-          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: alta",
           "extended": true,
           "weather_code": "13"
         }
@@ -181,7 +181,7 @@
           "date": "Sábado 05",
           "min": "15",
           "max": "30",
-          "evening": "Aumento de nubosidad.",
+          "evening": "Nuboso",
           "extended": false,
           "weather_code": "2"
         },
@@ -189,7 +189,7 @@
           "date": "Domingo 06",
           "min": "19",
           "max": "30",
-          "evening": "Algo nuboso, sin precipitaciones previstas",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
           "extended": true,
           "weather_code": "2"
         }
@@ -201,7 +201,7 @@
         {
           "date": "Jueves 03",
           "min": "6",
-          "max": "25",
+          "max": "24",
           "evening": "Claro",
           "extended": false,
           "weather_code": "2"
@@ -218,7 +218,7 @@
           "date": "Sábado 05",
           "min": "15",
           "max": "31",
-          "evening": "Aumento de nubosidad.",
+          "evening": "Algo nuboso",
           "extended": false,
           "weather_code": "13"
         },
@@ -226,7 +226,7 @@
           "date": "Domingo 06",
           "min": "18",
           "max": "32",
-          "evening": "Algo nuboso, probabilidad de precipitaciones: baja",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
           "extended": true,
           "weather_code": "13"
         }
