@@ -1,30 +1,30 @@
 {
-  "updated": "04/12/2026 17:25",
+  "updated": "04/12/2026 18:17",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 27.7,
+    "temperature": 27.4,
     "condition": "Algo nuboso",
     "present_weather": 2,
     "cloud_amount": "Algo nuboso",
     "observation_time": null,
-    "humidity": 25,
-    "wind_speed_kmh": 19.0,
-    "wind_direction_deg": 240,
+    "humidity": 26,
+    "wind_speed_kmh": 13.0,
+    "wind_direction_deg": 270,
     "visibility_m": 15000
   },
   "current_regions": {
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 27.6,
+      "temperature": 27.0,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
       "observation_time": null,
       "humidity": 32,
-      "wind_speed_kmh": 19.0,
+      "wind_speed_kmh": 6.0,
       "wind_direction_deg": 130,
       "visibility_m": 18000
     },
@@ -44,27 +44,27 @@
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 27.7,
+      "temperature": 27.4,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
       "observation_time": null,
-      "humidity": 25,
-      "wind_speed_kmh": 19.0,
-      "wind_direction_deg": 240,
+      "humidity": 26,
+      "wind_speed_kmh": 13.0,
+      "wind_direction_deg": 270,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 29.8,
+      "temperature": 29.2,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
       "observation_time": null,
       "humidity": 27,
-      "wind_speed_kmh": 9.0,
-      "wind_direction_deg": 360,
+      "wind_speed_kmh": 19.0,
+      "wind_direction_deg": 320,
       "visibility_m": 15000
     }
   },
@@ -72,14 +72,14 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 27.7,
+      "temperature": 27.4,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
       "observation_time": null,
-      "humidity": 25,
-      "wind_speed_kmh": 19.0,
-      "wind_direction_deg": 240,
+      "humidity": 26,
+      "wind_speed_kmh": 13.0,
+      "wind_direction_deg": 270,
       "visibility_m": 15000
     }
   },
@@ -97,7 +97,7 @@
         },
         {
           "date": "Sábado 05",
-          "min": "13",
+          "min": "12",
           "max": "30",
           "evening": "Aumento de nubosidad.",
           "extended": false,
@@ -105,15 +105,15 @@
         },
         {
           "date": "Domingo 06",
-          "min": "16",
+          "min": "15",
           "max": "31",
-          "evening": "Nuboso",
+          "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "13"
         },
         {
           "date": "Lunes 07",
-          "min": "18",
+          "min": "17",
           "max": "32",
           "evening": "Algo nuboso, probabilidad de precipitaciones: media",
           "extended": true,
@@ -127,7 +127,7 @@
         {
           "date": "Viernes 04",
           "min": "9",
-          "max": "29",
+          "max": "28",
           "evening": "Claro",
           "extended": false,
           "weather_code": "2"
@@ -135,8 +135,8 @@
         {
           "date": "Sábado 05",
           "min": "13",
-          "max": "31",
-          "evening": "Algo nuboso",
+          "max": "30",
+          "evening": "Nuboso",
           "extended": false,
           "weather_code": "13"
         },
@@ -171,7 +171,7 @@
         },
         {
           "date": "Sábado 05",
-          "min": "15",
+          "min": "14",
           "max": "30",
           "evening": "Nuboso",
           "extended": false,
@@ -181,7 +181,7 @@
           "date": "Domingo 06",
           "min": "19",
           "max": "30",
-          "evening": "Nuboso",
+          "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "2"
         },
@@ -189,7 +189,7 @@
           "date": "Lunes 07",
           "min": "20",
           "max": "27",
-          "evening": "Algo nuboso, sin precipitaciones previstas",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
           "extended": true,
           "weather_code": "2"
         }
@@ -208,9 +208,9 @@
         },
         {
           "date": "Sábado 05",
-          "min": "15",
+          "min": "14",
           "max": "31",
-          "evening": "Algo nuboso",
+          "evening": "Nuboso",
           "extended": false,
           "weather_code": "13"
         },
