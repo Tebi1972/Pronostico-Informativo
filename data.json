@@ -1,16 +1,16 @@
 {
-  "updated": "04/12/2026 05:23",
+  "updated": "04/12/2026 06:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 10.8,
-    "condition": "cl",
-    "present_weather": 1,
-    "cloud_amount": "cl",
-    "observation_time": "2026-12-04T08:10:00Z",
-    "humidity": 69,
-    "wind_speed_kmh": 15.0,
+    "temperature": 10.2,
+    "condition": "Algo nuboso",
+    "present_weather": 2,
+    "cloud_amount": "Algo nuboso",
+    "observation_time": "2026-12-04T09:10:00Z",
+    "humidity": 73,
+    "wind_speed_kmh": 9.0,
     "wind_direction_deg": 340,
     "visibility_m": 15000
   },
@@ -18,14 +18,14 @@
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 10.8,
+      "temperature": 10.4,
       "condition": "0",
       "present_weather": null,
       "cloud_amount": "0",
-      "observation_time": "2026-12-04T08:00:00Z",
-      "humidity": 73,
-      "wind_speed_kmh": 7.6,
-      "wind_direction_deg": 88,
+      "observation_time": "2026-12-04T09:00:00Z",
+      "humidity": 76,
+      "wind_speed_kmh": 10.1,
+      "wind_direction_deg": 125,
       "visibility_m": 15000
     },
     "Este": {
@@ -35,36 +35,36 @@
       "condition": "0",
       "present_weather": null,
       "cloud_amount": "0",
-      "observation_time": "2026-12-04T08:00:00Z",
-      "humidity": 74,
-      "wind_speed_kmh": 5.0,
-      "wind_direction_deg": 312,
+      "observation_time": "2026-12-04T09:00:00Z",
+      "humidity": 80,
+      "wind_speed_kmh": 5.8,
+      "wind_direction_deg": 326,
       "visibility_m": 18000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 10.8,
-      "condition": "cl",
-      "present_weather": 1,
-      "cloud_amount": "cl",
-      "observation_time": "2026-12-04T08:10:00Z",
-      "humidity": 69,
-      "wind_speed_kmh": 15.0,
+      "temperature": 10.2,
+      "condition": "Algo nuboso",
+      "present_weather": 2,
+      "cloud_amount": "Algo nuboso",
+      "observation_time": "2026-12-04T09:10:00Z",
+      "humidity": 73,
+      "wind_speed_kmh": 9.0,
       "wind_direction_deg": 340,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 6.4,
+      "temperature": 7.8,
       "condition": "0",
       "present_weather": null,
       "cloud_amount": "0",
-      "observation_time": "2026-12-04T08:00:00Z",
-      "humidity": 79,
-      "wind_speed_kmh": 4.3,
-      "wind_direction_deg": 95,
+      "observation_time": "2026-12-04T09:00:00Z",
+      "humidity": 84,
+      "wind_speed_kmh": 4.7,
+      "wind_direction_deg": 82,
       "visibility_m": 18000
     }
   },
@@ -72,13 +72,13 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 10.8,
-      "condition": "cl",
-      "present_weather": 1,
-      "cloud_amount": "cl",
-      "observation_time": "2026-12-04T08:10:00Z",
-      "humidity": 69,
-      "wind_speed_kmh": 15.0,
+      "temperature": 10.2,
+      "condition": "Algo nuboso",
+      "present_weather": 2,
+      "cloud_amount": "Algo nuboso",
+      "observation_time": "2026-12-04T09:10:00Z",
+      "humidity": 73,
+      "wind_speed_kmh": 9.0,
       "wind_direction_deg": 340,
       "visibility_m": 15000
     }
@@ -89,7 +89,7 @@
       "days": [
         {
           "date": "Viernes 04",
-          "min": "5",
+          "min": "3",
           "max": "27",
           "evening": "Claro",
           "extended": false,
@@ -126,7 +126,7 @@
       "days": [
         {
           "date": "Viernes 04",
-          "min": "12",
+          "min": "9",
           "max": "29",
           "evening": "Claro",
           "extended": false,
@@ -163,7 +163,7 @@
       "days": [
         {
           "date": "Viernes 04",
-          "min": "11",
+          "min": "10",
           "max": "26",
           "evening": "Claro",
           "extended": false,
@@ -200,7 +200,7 @@
       "days": [
         {
           "date": "Viernes 04",
-          "min": "10",
+          "min": "6",
           "max": "29",
           "evening": "Claro",
           "extended": false,
