@@ -1,5 +1,5 @@
 {
-  "updated": "05/12/2026 17:23",
+  "updated": "05/12/2026 17:41",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -97,8 +97,8 @@
         },
         {
           "date": "Domingo 06",
-          "min": "15",
-          "max": "31",
+          "min": "14",
+          "max": "29",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "13"
@@ -106,14 +106,14 @@
         {
           "date": "Lunes 07",
           "min": "17",
-          "max": "32",
+          "max": "31",
           "evening": "Nuboso",
           "extended": false,
           "weather_code": "13"
         },
         {
           "date": "Martes 08",
-          "min": "15",
+          "min": "14",
           "max": "30",
           "evening": "Algo nuboso, sin precipitaciones previstas",
           "extended": true,
@@ -135,7 +135,7 @@
         {
           "date": "Domingo 06",
           "min": "17",
-          "max": "32",
+          "max": "30",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "13"
@@ -143,16 +143,16 @@
         {
           "date": "Lunes 07",
           "min": "19",
-          "max": "35",
+          "max": "34",
           "evening": null,
           "extended": false,
           "weather_code": "2"
         },
         {
           "date": "Martes 08",
-          "min": "18",
+          "min": "19",
           "max": "33",
-          "evening": "Algo nuboso, sin precipitaciones previstas",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: baja",
           "extended": true,
           "weather_code": "13"
         }
@@ -164,7 +164,7 @@
         {
           "date": "Sábado 05",
           "min": "15",
-          "max": "30",
+          "max": "31",
           "evening": "Nuboso",
           "extended": false,
           "weather_code": "2"
@@ -172,14 +172,14 @@
         {
           "date": "Domingo 06",
           "min": "19",
-          "max": "30",
+          "max": "29",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "2"
         },
         {
           "date": "Lunes 07",
-          "min": "20",
+          "min": "19",
           "max": "27",
           "evening": "Nuboso",
           "extended": false,
@@ -187,8 +187,8 @@
         },
         {
           "date": "Martes 08",
-          "min": "15",
-          "max": "30",
+          "min": "16",
+          "max": "29",
           "evening": "Algo nuboso, probabilidad de precipitaciones: baja",
           "extended": true,
           "weather_code": "13"
@@ -201,7 +201,7 @@
         {
           "date": "Sábado 05",
           "min": "10",
-          "max": "31",
+          "max": "32",
           "evening": "Nuboso",
           "extended": false,
           "weather_code": "13"
@@ -218,14 +218,14 @@
           "date": "Lunes 07",
           "min": "19",
           "max": "34",
-          "evening": "Nuboso",
+          "evening": null,
           "extended": false,
           "weather_code": "2"
         },
         {
           "date": "Martes 08",
           "min": "16",
-          "max": "33",
+          "max": "32",
           "evening": "Algo nuboso, probabilidad de precipitaciones: media",
           "extended": true,
           "weather_code": "13"
