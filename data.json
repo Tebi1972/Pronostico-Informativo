@@ -1,5 +1,5 @@
 {
-  "updated": "11/12/2026 09:08",
+  "updated": "11/12/2026 09:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -22,7 +22,7 @@
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-11T11:00:00Z",
+      "observation_time": "2026-12-11T12:00:00Z",
       "humidity": 60,
       "wind_speed_kmh": 26.0,
       "wind_direction_deg": 120,
@@ -35,7 +35,7 @@
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-11T11:00:00Z",
+      "observation_time": "2026-12-11T12:00:00Z",
       "humidity": 64,
       "wind_speed_kmh": 9.0,
       "wind_direction_deg": 190,
@@ -61,7 +61,7 @@
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-11T11:00:00Z",
+      "observation_time": "2026-12-11T12:00:00Z",
       "humidity": 72,
       "wind_speed_kmh": 13.0,
       "wind_direction_deg": 80,
