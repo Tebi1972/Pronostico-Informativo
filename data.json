@@ -1,16 +1,16 @@
 {
-  "updated": "11/12/2026 05:23",
+  "updated": "11/12/2026 06:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 16.9,
+    "temperature": 17.5,
     "condition": "Algo nuboso",
     "present_weather": 2,
     "cloud_amount": "Algo nuboso",
-    "observation_time": "2026-12-11T08:10:00Z",
-    "humidity": 78,
-    "wind_speed_kmh": 9.0,
+    "observation_time": "2026-12-11T09:10:00Z",
+    "humidity": 80,
+    "wind_speed_kmh": 7.0,
     "wind_direction_deg": 120,
     "visibility_m": 15000
   },
@@ -18,14 +18,14 @@
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 19.0,
+      "temperature": 19.6,
       "condition": "Nuboso",
       "present_weather": null,
       "cloud_amount": "5 OKTAS",
-      "observation_time": "2026-12-11T08:00:00Z",
-      "humidity": 89,
-      "wind_speed_kmh": 4.0,
-      "wind_direction_deg": 77,
+      "observation_time": "2026-12-11T09:00:00Z",
+      "humidity": 87,
+      "wind_speed_kmh": 8.6,
+      "wind_direction_deg": 104,
       "visibility_m": 12000
     },
     "Este": {
@@ -35,36 +35,36 @@
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "3 OKTAS",
-      "observation_time": "2026-12-11T08:00:00Z",
-      "humidity": 91,
-      "wind_speed_kmh": 11.2,
-      "wind_direction_deg": 237,
+      "observation_time": "2026-12-11T09:00:00Z",
+      "humidity": 92,
+      "wind_speed_kmh": 7.6,
+      "wind_direction_deg": 254,
       "visibility_m": 18000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 16.9,
+      "temperature": 17.5,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-11T08:10:00Z",
-      "humidity": 78,
-      "wind_speed_kmh": 9.0,
+      "observation_time": "2026-12-11T09:10:00Z",
+      "humidity": 80,
+      "wind_speed_kmh": 7.0,
       "wind_direction_deg": 120,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 18.5,
+      "temperature": 18.4,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-11T08:00:00Z",
-      "humidity": 82,
-      "wind_speed_kmh": 7.9,
-      "wind_direction_deg": 90,
+      "observation_time": "2026-12-11T09:00:00Z",
+      "humidity": 84,
+      "wind_speed_kmh": 11.2,
+      "wind_direction_deg": 76,
       "visibility_m": 15000
     }
   },
@@ -72,13 +72,13 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 16.9,
+      "temperature": 17.5,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-11T08:10:00Z",
-      "humidity": 78,
-      "wind_speed_kmh": 9.0,
+      "observation_time": "2026-12-11T09:10:00Z",
+      "humidity": 80,
+      "wind_speed_kmh": 7.0,
       "wind_direction_deg": 120,
       "visibility_m": 15000
     }
@@ -89,7 +89,7 @@
       "days": [
         {
           "date": "Viernes 11",
-          "min": "13",
+          "min": "11",
           "max": "27",
           "evening": "Nuboso y nieblas",
           "extended": false,
@@ -126,7 +126,7 @@
       "days": [
         {
           "date": "Viernes 11",
-          "min": "19",
+          "min": "17",
           "max": "31",
           "evening": "Algo nuboso",
           "extended": false,
@@ -163,7 +163,7 @@
       "days": [
         {
           "date": "Viernes 11",
-          "min": "16",
+          "min": "15",
           "max": "24",
           "evening": "Nuboso",
           "extended": false,
@@ -200,7 +200,7 @@
       "days": [
         {
           "date": "Viernes 11",
-          "min": "18",
+          "min": "17",
           "max": "30",
           "evening": "Nuboso con lluvias",
           "extended": false,
