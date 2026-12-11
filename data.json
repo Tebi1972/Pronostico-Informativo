@@ -1,5 +1,5 @@
 {
-  "updated": "11/12/2026 12:15",
+  "updated": "11/12/2026 12:23",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -107,7 +107,7 @@
           "date": "Domingo 13",
           "min": "16",
           "max": "27",
-          "evening": "Cubierto con lluvias",
+          "evening": "Cubierto con lluvias y tormentas",
           "extended": false,
           "weather_code": "4"
         },
@@ -117,7 +117,7 @@
           "max": "31",
           "evening": "Probabilidad de precipitaciones: alta",
           "extended": true,
-          "weather_code": "6"
+          "weather_code": "11"
         }
       ]
     },
@@ -152,9 +152,9 @@
           "date": "Lunes 14",
           "min": "18",
           "max": "30",
-          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
+          "evening": "Probabilidad de precipitaciones: alta",
           "extended": true,
-          "weather_code": "13"
+          "weather_code": "11"
         }
       ]
     },
@@ -189,9 +189,9 @@
           "date": "Lunes 14",
           "min": "19",
           "max": "27",
-          "evening": "Algo nuboso, probabilidad de precipitaciones: baja",
+          "evening": "Probabilidad de precipitaciones: media",
           "extended": true,
-          "weather_code": "13"
+          "weather_code": "6"
         }
       ]
     },
@@ -226,9 +226,9 @@
           "date": "Lunes 14",
           "min": "18",
           "max": "31",
-          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
+          "evening": "Probabilidad de precipitaciones: media",
           "extended": true,
-          "weather_code": "13"
+          "weather_code": "6"
         }
       ]
     }
