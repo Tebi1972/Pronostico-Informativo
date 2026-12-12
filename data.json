@@ -1,5 +1,5 @@
 {
-  "updated": "12/12/2026 18:15",
+  "updated": "12/12/2026 18:23",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -31,15 +31,15 @@
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 22.7,
+      "temperature": 22.8,
       "condition": "Algo nuboso",
-      "present_weather": null,
-      "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
+      "present_weather": 2,
+      "cloud_amount": "Algo nuboso",
       "observation_time": "2026-12-12T21:00:00Z",
-      "humidity": 61,
-      "wind_speed_kmh": 23.4,
-      "wind_direction_deg": 79,
-      "visibility_m": 20000
+      "humidity": 59,
+      "wind_speed_kmh": 26.0,
+      "wind_direction_deg": 90,
+      "visibility_m": 18000
     },
     "Sur": {
       "station": "Carrasco",
