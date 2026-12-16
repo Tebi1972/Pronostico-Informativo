@@ -1,5 +1,5 @@
 {
-  "updated": "16/12/2026 15:06",
+  "updated": "16/12/2026 15:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -22,7 +22,7 @@
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-16T17:00:00Z",
+      "observation_time": "2026-12-16T18:00:00Z",
       "humidity": 46,
       "wind_speed_kmh": 13.0,
       "wind_direction_deg": 290,
@@ -35,7 +35,7 @@
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-16T17:00:00Z",
+      "observation_time": "2026-12-16T18:00:00Z",
       "humidity": 63,
       "wind_speed_kmh": 17.0,
       "wind_direction_deg": 190,
@@ -57,14 +57,14 @@
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 30.3,
+      "temperature": 31.0,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-16T17:00:00Z",
+      "observation_time": "2026-12-16T18:00:00Z",
       "humidity": 34,
       "wind_speed_kmh": 15.1,
-      "wind_direction_deg": 275,
+      "wind_direction_deg": 276,
       "visibility_m": 18000
     }
   },
