@@ -1,5 +1,5 @@
 {
-  "updated": "18/12/2026 19:15",
+  "updated": "18/12/2026 19:23",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -57,15 +57,15 @@
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 29.4,
-      "condition": "Algo nuboso",
-      "present_weather": null,
-      "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
+      "temperature": 28.9,
+      "condition": "Nuboso",
+      "present_weather": 13,
+      "cloud_amount": "Nuboso",
       "observation_time": "2026-12-18T22:00:00Z",
-      "humidity": 42,
-      "wind_speed_kmh": 7.6,
-      "wind_direction_deg": 207,
-      "visibility_m": 15000
+      "humidity": 51,
+      "wind_speed_kmh": 9.0,
+      "wind_direction_deg": 210,
+      "visibility_m": 18000
     }
   },
   "locations": {
