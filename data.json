@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026 11:23",
+  "updated": "19/12/2026 12:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -99,14 +99,14 @@
           "date": "Domingo 20",
           "min": "16",
           "max": "30",
-          "evening": "Nuboso con tormentas y nieblas",
+          "evening": "Nuboso con lluvias y tormentas y nieblas",
           "extended": false,
           "weather_code": "13"
         },
         {
           "date": "Lunes 21",
           "min": "18",
-          "max": "31",
+          "max": "33",
           "evening": "Nuboso",
           "extended": false,
           "weather_code": "4"
@@ -117,7 +117,7 @@
           "max": "30",
           "evening": "Probabilidad de precipitaciones: alta",
           "extended": true,
-          "weather_code": "7"
+          "weather_code": "11"
         }
       ]
     },
@@ -143,8 +143,8 @@
         {
           "date": "Lunes 21",
           "min": "22",
-          "max": "33",
-          "evening": "Nuboso",
+          "max": "35",
+          "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "4"
         },
@@ -173,14 +173,14 @@
           "date": "Domingo 20",
           "min": "17",
           "max": "30",
-          "evening": "Nuboso con lluvias",
+          "evening": "Algo nuboso",
           "extended": false,
           "weather_code": "13"
         },
         {
           "date": "Lunes 21",
           "min": "19",
-          "max": "28",
+          "max": "32",
           "evening": "Nuboso",
           "extended": false,
           "weather_code": "4"
@@ -201,7 +201,7 @@
         {
           "date": "Sábado 19",
           "min": "17",
-          "max": "33",
+          "max": "34",
           "evening": "Algo nuboso con tormentas",
           "extended": false,
           "weather_code": "13"
@@ -217,7 +217,7 @@
         {
           "date": "Lunes 21",
           "min": "20",
-          "max": "32",
+          "max": "36",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "4"
@@ -228,7 +228,7 @@
           "max": "29",
           "evening": "Probabilidad de precipitaciones: alta",
           "extended": true,
-          "weather_code": "7"
+          "weather_code": "11"
         }
       ]
     }
