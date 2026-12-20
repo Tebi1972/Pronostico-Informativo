@@ -1,17 +1,17 @@
 {
-  "updated": "19/12/2026 21:23",
+  "updated": "19/12/2026 22:10",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 24.2,
-    "condition": "Nuboso",
+    "temperature": 23.4,
+    "condition": "Cubierto",
     "present_weather": 10,
-    "cloud_amount": "Nuboso",
+    "cloud_amount": "Cubierto",
     "observation_time": "2026-12-20T00:00:00Z",
-    "humidity": 65,
+    "humidity": 68,
     "wind_speed_kmh": 20.0,
-    "wind_direction_deg": 90,
+    "wind_direction_deg": 70,
     "visibility_m": 15000
   },
   "current_regions": {
@@ -44,14 +44,14 @@
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 24.2,
-      "condition": "Nuboso",
+      "temperature": 23.4,
+      "condition": "Cubierto",
       "present_weather": 10,
-      "cloud_amount": "Nuboso",
+      "cloud_amount": "Cubierto",
       "observation_time": "2026-12-20T00:00:00Z",
-      "humidity": 65,
+      "humidity": 68,
       "wind_speed_kmh": 20.0,
-      "wind_direction_deg": 90,
+      "wind_direction_deg": 70,
       "visibility_m": 15000
     },
     "Oeste": {
@@ -72,14 +72,14 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 24.2,
-      "condition": "Nuboso",
+      "temperature": 23.4,
+      "condition": "Cubierto",
       "present_weather": 10,
-      "cloud_amount": "Nuboso",
+      "cloud_amount": "Cubierto",
       "observation_time": "2026-12-20T00:00:00Z",
-      "humidity": 65,
+      "humidity": 68,
       "wind_speed_kmh": 20.0,
-      "wind_direction_deg": 90,
+      "wind_direction_deg": 70,
       "visibility_m": 15000
     }
   },
