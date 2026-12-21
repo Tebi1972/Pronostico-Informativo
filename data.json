@@ -1,5 +1,5 @@
 {
-  "updated": "21/12/2026 17:15",
+  "updated": "21/12/2026 17:23",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -90,7 +90,7 @@
         {
           "date": "Lunes 21",
           "min": "17",
-          "max": "33",
+          "max": "36",
           "evening": "Nuboso con tormentas",
           "extended": false,
           "weather_code": "4"
@@ -164,7 +164,7 @@
         {
           "date": "Lunes 21",
           "min": "20",
-          "max": "32",
+          "max": "33",
           "evening": "Nuboso con tormentas",
           "extended": false,
           "weather_code": "4"
@@ -201,7 +201,7 @@
         {
           "date": "Lunes 21",
           "min": "21",
-          "max": "33",
+          "max": "36",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "4"
