@@ -1,5 +1,5 @@
 {
-  "updated": "22/12/2026 01:23",
+  "updated": "22/12/2026 02:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -8,11 +8,11 @@
     "condition": "Cubierto",
     "present_weather": 10,
     "cloud_amount": "Cubierto",
-    "observation_time": "2026-12-22T04:10:00Z",
-    "humidity": 97,
+    "observation_time": "2026-12-22T05:10:00Z",
+    "humidity": 92,
     "wind_speed_kmh": 17.0,
-    "wind_direction_deg": 100,
-    "visibility_m": 10000
+    "wind_direction_deg": 90,
+    "visibility_m": 12000
   },
   "current_regions": {
     "Norte": {
@@ -22,23 +22,23 @@
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-22T04:00:00Z",
+      "observation_time": "2026-12-22T05:00:00Z",
       "humidity": 78,
-      "wind_speed_kmh": 9.7,
-      "wind_direction_deg": 49,
+      "wind_speed_kmh": 17.3,
+      "wind_direction_deg": 18,
       "visibility_m": 15000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 23.9,
+      "temperature": 24.1,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "2 OKTAS",
-      "observation_time": "2026-12-22T04:00:00Z",
+      "observation_time": "2026-12-22T05:00:00Z",
       "humidity": 89,
-      "wind_speed_kmh": 7.9,
-      "wind_direction_deg": 325,
+      "wind_speed_kmh": 9.7,
+      "wind_direction_deg": 356,
       "visibility_m": 18000
     },
     "Sur": {
@@ -48,23 +48,23 @@
       "condition": "Cubierto",
       "present_weather": 10,
       "cloud_amount": "Cubierto",
-      "observation_time": "2026-12-22T04:10:00Z",
-      "humidity": 97,
+      "observation_time": "2026-12-22T05:10:00Z",
+      "humidity": 92,
       "wind_speed_kmh": 17.0,
-      "wind_direction_deg": 100,
-      "visibility_m": 10000
+      "wind_direction_deg": 90,
+      "visibility_m": 12000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 23.2,
+      "temperature": 23.4,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-22T04:00:00Z",
-      "humidity": 85,
-      "wind_speed_kmh": 11.5,
-      "wind_direction_deg": 105,
+      "observation_time": "2026-12-22T05:00:00Z",
+      "humidity": 87,
+      "wind_speed_kmh": 10.8,
+      "wind_direction_deg": 99,
       "visibility_m": 15000
     }
   },
@@ -76,11 +76,11 @@
       "condition": "Cubierto",
       "present_weather": 10,
       "cloud_amount": "Cubierto",
-      "observation_time": "2026-12-22T04:10:00Z",
-      "humidity": 97,
+      "observation_time": "2026-12-22T05:10:00Z",
+      "humidity": 92,
       "wind_speed_kmh": 17.0,
-      "wind_direction_deg": 100,
-      "visibility_m": 10000
+      "wind_direction_deg": 90,
+      "visibility_m": 12000
     }
   },
   "forecasts": {
