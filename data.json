@@ -1,18 +1,18 @@
 {
-  "updated": "22/12/2026 05:23",
+  "updated": "22/12/2026 06:09",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 21.7,
+    "temperature": 21.9,
     "condition": "Nuboso",
     "present_weather": 13,
     "cloud_amount": "Nuboso",
     "observation_time": "2026-12-22T08:10:00Z",
-    "humidity": 94,
+    "humidity": 93,
     "wind_speed_kmh": 0.0,
     "wind_direction_deg": null,
-    "visibility_m": 12000
+    "visibility_m": 15000
   },
   "current_regions": {
     "Norte": {
@@ -44,15 +44,15 @@
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 21.7,
+      "temperature": 21.9,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
       "observation_time": "2026-12-22T08:10:00Z",
-      "humidity": 94,
+      "humidity": 93,
       "wind_speed_kmh": 0.0,
       "wind_direction_deg": null,
-      "visibility_m": 12000
+      "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
@@ -72,15 +72,15 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 21.7,
+      "temperature": 21.9,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
       "observation_time": "2026-12-22T08:10:00Z",
-      "humidity": 94,
+      "humidity": 93,
       "wind_speed_kmh": 0.0,
       "wind_direction_deg": null,
-      "visibility_m": 12000
+      "visibility_m": 15000
     }
   },
   "forecasts": {
