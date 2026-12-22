@@ -1,5 +1,5 @@
 {
-  "updated": "22/12/2026 13:23",
+  "updated": "22/12/2026 13:57",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -201,7 +201,7 @@
         {
           "date": "Martes 22",
           "min": "20",
-          "max": "31",
+          "max": "32",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "11"
