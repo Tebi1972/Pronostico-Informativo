@@ -1,85 +1,85 @@
 {
-  "updated": "22/12/2026 10:23",
+  "updated": "22/12/2026 11:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 25.7,
+    "temperature": 27.5,
     "condition": "Nuboso",
     "present_weather": 13,
     "cloud_amount": "Nuboso",
-    "observation_time": "2026-12-22T13:10:00Z",
-    "humidity": 80,
-    "wind_speed_kmh": 15.0,
-    "wind_direction_deg": 80,
+    "observation_time": "2026-12-22T14:10:00Z",
+    "humidity": 76,
+    "wind_speed_kmh": 7.0,
+    "wind_direction_deg": 60,
     "visibility_m": 15000
   },
   "current_regions": {
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 22.6,
+      "temperature": 23.4,
       "condition": "Cubierto",
-      "present_weather": 7,
+      "present_weather": 11,
       "cloud_amount": "Cubierto",
-      "observation_time": "2026-12-22T13:00:00Z",
-      "humidity": 90,
-      "wind_speed_kmh": 19.0,
-      "wind_direction_deg": 340,
+      "observation_time": "2026-12-22T14:00:00Z",
+      "humidity": 86,
+      "wind_speed_kmh": 20.0,
+      "wind_direction_deg": 330,
       "visibility_m": 5000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 28.0,
-      "condition": "Cubierto",
-      "present_weather": 4,
-      "cloud_amount": "Cubierto",
-      "observation_time": "2026-12-22T13:00:00Z",
-      "humidity": 80,
+      "temperature": 29.8,
+      "condition": "Nuboso",
+      "present_weather": 13,
+      "cloud_amount": "Nuboso",
+      "observation_time": "2026-12-22T14:00:00Z",
+      "humidity": 68,
       "wind_speed_kmh": 4.0,
-      "wind_direction_deg": 20,
-      "visibility_m": 15000
+      "wind_direction_deg": 300,
+      "visibility_m": 20000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 25.7,
+      "temperature": 27.5,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-22T13:10:00Z",
-      "humidity": 80,
-      "wind_speed_kmh": 15.0,
-      "wind_direction_deg": 80,
+      "observation_time": "2026-12-22T14:10:00Z",
+      "humidity": 76,
+      "wind_speed_kmh": 7.0,
+      "wind_direction_deg": 60,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 26.3,
+      "temperature": 27.9,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-22T13:00:00Z",
-      "humidity": 79,
-      "wind_speed_kmh": 6.0,
-      "wind_direction_deg": 360,
-      "visibility_m": 18000
+      "observation_time": "2026-12-22T14:00:00Z",
+      "humidity": 69,
+      "wind_speed_kmh": 19.0,
+      "wind_direction_deg": 350,
+      "visibility_m": 20000
     }
   },
   "locations": {
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 25.7,
+      "temperature": 27.5,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-22T13:10:00Z",
-      "humidity": 80,
-      "wind_speed_kmh": 15.0,
-      "wind_direction_deg": 80,
+      "observation_time": "2026-12-22T14:10:00Z",
+      "humidity": 76,
+      "wind_speed_kmh": 7.0,
+      "wind_direction_deg": 60,
       "visibility_m": 15000
     }
   },
@@ -126,7 +126,7 @@
       "days": [
         {
           "date": "Martes 22",
-          "min": "22",
+          "min": "20",
           "max": "32",
           "evening": "Cubierto con lluvias y tormentas",
           "extended": false,
@@ -164,7 +164,7 @@
         {
           "date": "Martes 22",
           "min": "21",
-          "max": "28",
+          "max": "31",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "7"
@@ -200,7 +200,7 @@
       "days": [
         {
           "date": "Martes 22",
-          "min": "21",
+          "min": "20",
           "max": "31",
           "evening": "Cubierto con lluvias y tormentas",
           "extended": false,
