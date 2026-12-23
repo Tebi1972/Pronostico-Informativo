@@ -1,70 +1,70 @@
 {
-  "updated": "22/12/2026 23:35",
+  "updated": "23/12/2026 00:16",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 26.1,
-    "condition": "Nuboso",
-    "present_weather": 13,
-    "cloud_amount": "Nuboso",
-    "observation_time": "2026-12-23T02:10:00Z",
-    "humidity": 80,
-    "wind_speed_kmh": 7.0,
-    "wind_direction_deg": 90,
+    "temperature": 25.2,
+    "condition": "Cubierto",
+    "present_weather": 4,
+    "cloud_amount": "Cubierto",
+    "observation_time": "2026-12-23T03:10:00Z",
+    "humidity": 85,
+    "wind_speed_kmh": 4.0,
+    "wind_direction_deg": 310,
     "visibility_m": 15000
   },
   "current_regions": {
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 22.1,
+      "temperature": 21.4,
       "condition": "Nuboso",
       "present_weather": null,
       "cloud_amount": "6 OKTAS",
-      "observation_time": "2026-12-23T02:00:00Z",
-      "humidity": 92,
-      "wind_speed_kmh": 6.5,
-      "wind_direction_deg": 26,
+      "observation_time": "2026-12-23T03:00:00Z",
+      "humidity": 95,
+      "wind_speed_kmh": 2.2,
+      "wind_direction_deg": 281,
       "visibility_m": 10000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 24.1,
+      "temperature": 24.0,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-23T02:00:00Z",
+      "observation_time": "2026-12-23T03:00:00Z",
       "humidity": 87,
-      "wind_speed_kmh": 4.7,
-      "wind_direction_deg": 86,
+      "wind_speed_kmh": 5.0,
+      "wind_direction_deg": 155,
       "visibility_m": 15000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 26.1,
-      "condition": "Nuboso",
-      "present_weather": 13,
-      "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-23T02:10:00Z",
-      "humidity": 80,
-      "wind_speed_kmh": 7.0,
-      "wind_direction_deg": 90,
+      "temperature": 25.2,
+      "condition": "Cubierto",
+      "present_weather": 4,
+      "cloud_amount": "Cubierto",
+      "observation_time": "2026-12-23T03:10:00Z",
+      "humidity": 85,
+      "wind_speed_kmh": 4.0,
+      "wind_direction_deg": 310,
       "visibility_m": 15000
     },
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 23.5,
+      "temperature": 23.6,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-23T02:00:00Z",
-      "humidity": 90,
-      "wind_speed_kmh": 6.5,
-      "wind_direction_deg": 108,
+      "observation_time": "2026-12-23T03:00:00Z",
+      "humidity": 89,
+      "wind_speed_kmh": 16.6,
+      "wind_direction_deg": 234,
       "visibility_m": 20000
     }
   },
@@ -72,14 +72,14 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 26.1,
-      "condition": "Nuboso",
-      "present_weather": 13,
-      "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-23T02:10:00Z",
-      "humidity": 80,
-      "wind_speed_kmh": 7.0,
-      "wind_direction_deg": 90,
+      "temperature": 25.2,
+      "condition": "Cubierto",
+      "present_weather": 4,
+      "cloud_amount": "Cubierto",
+      "observation_time": "2026-12-23T03:10:00Z",
+      "humidity": 85,
+      "wind_speed_kmh": 4.0,
+      "wind_direction_deg": 310,
       "visibility_m": 15000
     }
   },
@@ -87,14 +87,6 @@
     "E": {
       "name": "Este",
       "days": [
-        {
-          "date": "Martes 22",
-          "min": "20",
-          "max": "33",
-          "evening": "Nuboso con lluvias y tormentas y nieblas",
-          "extended": false,
-          "weather_code": "11"
-        },
         {
           "date": "Miércoles 23",
           "min": "20",
@@ -107,7 +99,7 @@
           "date": "Jueves 24",
           "min": "19",
           "max": "28",
-          "evening": "Nuboso con lluvias y nieblas",
+          "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "4"
         },
@@ -115,9 +107,17 @@
           "date": "Viernes 25",
           "min": "18",
           "max": "28",
-          "evening": "Cubierto, probabilidad de precipitaciones: media",
-          "extended": true,
+          "evening": "Cubierto con lluvias y tormentas",
+          "extended": false,
           "weather_code": "4"
+        },
+        {
+          "date": "Sábado 26",
+          "min": "16",
+          "max": "29",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: baja",
+          "extended": true,
+          "weather_code": "2"
         }
       ]
     },
@@ -125,17 +125,9 @@
       "name": "Norte",
       "days": [
         {
-          "date": "Martes 22",
-          "min": "20",
-          "max": "28",
-          "evening": "Nuboso con lluvias y tormentas",
-          "extended": false,
-          "weather_code": "11"
-        },
-        {
           "date": "Miércoles 23",
           "min": "22",
-          "max": "32",
+          "max": "34",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "11"
@@ -143,7 +135,7 @@
         {
           "date": "Jueves 24",
           "min": "21",
-          "max": "30",
+          "max": "32",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "11"
@@ -151,10 +143,18 @@
         {
           "date": "Viernes 25",
           "min": "21",
-          "max": "30",
-          "evening": "Probabilidad de precipitaciones: alta",
-          "extended": true,
+          "max": "32",
+          "evening": "Nuboso con lluvias y tormentas",
+          "extended": false,
           "weather_code": "11"
+        },
+        {
+          "date": "Sábado 26",
+          "min": "18",
+          "max": "31",
+          "evening": "Algo nuboso, probabilidad de precipitaciones: media",
+          "extended": true,
+          "weather_code": "13"
         }
       ]
     },
@@ -162,17 +162,9 @@
       "name": "Sur",
       "days": [
         {
-          "date": "Martes 22",
-          "min": "21",
-          "max": "32",
-          "evening": "Nuboso con lluvias y tormentas",
-          "extended": false,
-          "weather_code": "7"
-        },
-        {
           "date": "Miércoles 23",
           "min": "21",
-          "max": "28",
+          "max": "30",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
           "weather_code": "4"
@@ -188,24 +180,24 @@
         {
           "date": "Viernes 25",
           "min": "19",
-          "max": "28",
-          "evening": "Cubierto, probabilidad de precipitaciones: baja",
-          "extended": true,
+          "max": "29",
+          "evening": "Nuboso con lluvias y tormentas",
+          "extended": false,
           "weather_code": "4"
+        },
+        {
+          "date": "Sábado 26",
+          "min": "18",
+          "max": "28",
+          "evening": "Algo nuboso, sin precipitaciones previstas",
+          "extended": true,
+          "weather_code": "2"
         }
       ]
     },
     "SO": {
       "name": "Oeste",
       "days": [
-        {
-          "date": "Martes 22",
-          "min": "20",
-          "max": "32",
-          "evening": "Nuboso con lluvias y tormentas",
-          "extended": false,
-          "weather_code": "11"
-        },
         {
           "date": "Miércoles 23",
           "min": "21",
@@ -225,10 +217,18 @@
         {
           "date": "Viernes 25",
           "min": "20",
-          "max": "31",
-          "evening": "Cubierto, probabilidad de precipitaciones: media",
-          "extended": true,
+          "max": "30",
+          "evening": "Nuboso con lluvias y tormentas",
+          "extended": false,
           "weather_code": "4"
+        },
+        {
+          "date": "Sábado 26",
+          "min": "17",
+          "max": "30",
+          "evening": "Algo nuboso, sin precipitaciones previstas",
+          "extended": true,
+          "weather_code": "2"
         }
       ]
     }
