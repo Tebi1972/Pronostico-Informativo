@@ -1,5 +1,5 @@
 {
-  "updated": "25/12/2026 13:15",
+  "updated": "25/12/2026 13:23",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -59,12 +59,12 @@
       "wigos": "0-20000-0-86490",
       "temperature": 26.0,
       "condition": "Cubierto",
-      "present_weather": null,
-      "cloud_amount": "7 OKTAS OR MORE, BUT NOT 8 OKTAS",
+      "present_weather": 4,
+      "cloud_amount": "Cubierto",
       "observation_time": "2026-12-25T16:00:00Z",
       "humidity": 81,
-      "wind_speed_kmh": 23.0,
-      "wind_direction_deg": 53,
+      "wind_speed_kmh": 15.0,
+      "wind_direction_deg": 50,
       "visibility_m": 15000
     }
   },
