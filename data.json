@@ -1,15 +1,15 @@
 {
-  "updated": "28/12/2026 05:23",
+  "updated": "28/12/2026 06:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 14.1,
+    "temperature": 14.3,
     "condition": "Nuboso",
     "present_weather": 13,
     "cloud_amount": "Nuboso",
-    "observation_time": "2026-12-28T08:10:00Z",
-    "humidity": 86,
+    "observation_time": "2026-12-28T09:10:00Z",
+    "humidity": 85,
     "wind_speed_kmh": 9.0,
     "wind_direction_deg": 30,
     "visibility_m": 15000
@@ -18,38 +18,38 @@
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 19.8,
+      "temperature": 19.9,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-28T08:00:00Z",
-      "humidity": 87,
-      "wind_speed_kmh": 17.6,
-      "wind_direction_deg": 120,
+      "observation_time": "2026-12-28T09:00:00Z",
+      "humidity": 83,
+      "wind_speed_kmh": 19.1,
+      "wind_direction_deg": 121,
       "visibility_m": 15000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 9.9,
+      "temperature": 10.0,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-28T08:00:00Z",
+      "observation_time": "2026-12-28T09:00:00Z",
       "humidity": 97,
-      "wind_speed_kmh": 3.6,
-      "wind_direction_deg": 9,
+      "wind_speed_kmh": 5.0,
+      "wind_direction_deg": 10,
       "visibility_m": 18000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 14.1,
+      "temperature": 14.3,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-28T08:10:00Z",
-      "humidity": 86,
+      "observation_time": "2026-12-28T09:10:00Z",
+      "humidity": 85,
       "wind_speed_kmh": 9.0,
       "wind_direction_deg": 30,
       "visibility_m": 15000
@@ -57,14 +57,14 @@
     "Oeste": {
       "station": "Mercedes",
       "wigos": "0-20000-0-86490",
-      "temperature": 17.6,
+      "temperature": 17.9,
       "condition": "Algo nuboso",
       "present_weather": null,
       "cloud_amount": "1 OKTA OR LESS, BUT NOT ZERO",
-      "observation_time": "2026-12-28T08:00:00Z",
-      "humidity": 85,
-      "wind_speed_kmh": 17.3,
-      "wind_direction_deg": 77,
+      "observation_time": "2026-12-28T09:00:00Z",
+      "humidity": 87,
+      "wind_speed_kmh": 9.7,
+      "wind_direction_deg": 70,
       "visibility_m": 15000
     }
   },
@@ -72,12 +72,12 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 14.1,
+      "temperature": 14.3,
       "condition": "Nuboso",
       "present_weather": 13,
       "cloud_amount": "Nuboso",
-      "observation_time": "2026-12-28T08:10:00Z",
-      "humidity": 86,
+      "observation_time": "2026-12-28T09:10:00Z",
+      "humidity": 85,
       "wind_speed_kmh": 9.0,
       "wind_direction_deg": 30,
       "visibility_m": 15000
@@ -89,9 +89,9 @@
       "days": [
         {
           "date": "Lunes 28",
-          "min": "11",
+          "min": "9",
           "max": "27",
-          "evening": "Algo nuboso",
+          "evening": "Nuboso",
           "extended": false,
           "weather_code": "2"
         },
@@ -126,9 +126,9 @@
       "days": [
         {
           "date": "Lunes 28",
-          "min": "16",
+          "min": "18",
           "max": "29",
-          "evening": "Nuboso con lluvias y tormentas",
+          "evening": "Nuboso con lluvias",
           "extended": false,
           "weather_code": "13"
         },
@@ -163,9 +163,9 @@
       "days": [
         {
           "date": "Lunes 28",
-          "min": "13",
+          "min": "15",
           "max": "27",
-          "evening": "Algo nuboso",
+          "evening": "Disminución de nubosidad.",
           "extended": false,
           "weather_code": "2"
         },
@@ -202,7 +202,7 @@
           "date": "Lunes 28",
           "min": "13",
           "max": "30",
-          "evening": "Algo nuboso",
+          "evening": "Disminución de nubosidad.",
           "extended": false,
           "weather_code": "2"
         },
