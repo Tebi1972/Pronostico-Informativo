@@ -1,5 +1,5 @@
 {
-  "updated": "30/12/2026 11:15",
+  "updated": "30/12/2026 11:23",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
@@ -89,7 +89,7 @@
       "days": [
         {
           "date": "Miércoles 30",
-          "min": "17",
+          "min": "19",
           "max": "27",
           "evening": "Nuboso con lluvias y tormentas",
           "extended": false,
@@ -163,7 +163,7 @@
       "days": [
         {
           "date": "Miércoles 30",
-          "min": "16",
+          "min": "21",
           "max": "25",
           "evening": null,
           "extended": false,
@@ -200,7 +200,7 @@
       "days": [
         {
           "date": "Miércoles 30",
-          "min": "18",
+          "min": "19",
           "max": "28",
           "evening": "Cubierto con lluvias y tormentas",
           "extended": false,
