@@ -1,16 +1,16 @@
 {
-  "updated": "31/12/2026 05:23",
+  "updated": "31/12/2026 06:15",
   "source": "INUMET",
   "current": {
     "station": "Carrasco",
     "wigos": "0-20000-0-86580",
-    "temperature": 12.8,
+    "temperature": 11.6,
     "condition": "Algo nuboso",
     "present_weather": 2,
     "cloud_amount": "Algo nuboso",
-    "observation_time": "2026-12-31T08:10:00Z",
-    "humidity": 75,
-    "wind_speed_kmh": 6.0,
+    "observation_time": "2026-12-31T09:10:00Z",
+    "humidity": 82,
+    "wind_speed_kmh": 7.0,
     "wind_direction_deg": 330,
     "visibility_m": 15000
   },
@@ -18,39 +18,39 @@
     "Norte": {
       "station": "Artigas",
       "wigos": "0-20000-0-86330",
-      "temperature": 14.9,
+      "temperature": 14.3,
       "condition": "Cubierto",
       "present_weather": null,
       "cloud_amount": "7 OKTAS OR MORE, BUT NOT 8 OKTAS",
-      "observation_time": "2026-12-31T08:00:00Z",
-      "humidity": 84,
-      "wind_speed_kmh": 14.8,
-      "wind_direction_deg": 165,
+      "observation_time": "2026-12-31T09:00:00Z",
+      "humidity": 86,
+      "wind_speed_kmh": 14.0,
+      "wind_direction_deg": 167,
       "visibility_m": 10000
     },
     "Este": {
       "station": "Rocha",
       "wigos": "0-20000-0-86565",
-      "temperature": 11.4,
+      "temperature": 12.0,
       "condition": "Cubierto",
       "present_weather": null,
       "cloud_amount": "8 OKTAS",
-      "observation_time": "2026-12-31T08:00:00Z",
-      "humidity": 83,
-      "wind_speed_kmh": 4.3,
-      "wind_direction_deg": 292,
+      "observation_time": "2026-12-31T09:00:00Z",
+      "humidity": 78,
+      "wind_speed_kmh": 5.8,
+      "wind_direction_deg": 284,
       "visibility_m": 1000
     },
     "Sur": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 12.8,
+      "temperature": 11.6,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-31T08:10:00Z",
-      "humidity": 75,
-      "wind_speed_kmh": 6.0,
+      "observation_time": "2026-12-31T09:10:00Z",
+      "humidity": 82,
+      "wind_speed_kmh": 7.0,
       "wind_direction_deg": 330,
       "visibility_m": 15000
     },
@@ -61,10 +61,10 @@
       "condition": "Nuboso",
       "present_weather": null,
       "cloud_amount": "5 OKTAS",
-      "observation_time": "2026-12-31T08:00:00Z",
-      "humidity": 96,
-      "wind_speed_kmh": 3.6,
-      "wind_direction_deg": 134,
+      "observation_time": "2026-12-31T09:00:00Z",
+      "humidity": 97,
+      "wind_speed_kmh": 3.2,
+      "wind_direction_deg": 107,
       "visibility_m": 10000
     }
   },
@@ -72,13 +72,13 @@
     "montevideo_carrasco": {
       "station": "Carrasco",
       "wigos": "0-20000-0-86580",
-      "temperature": 12.8,
+      "temperature": 11.6,
       "condition": "Algo nuboso",
       "present_weather": 2,
       "cloud_amount": "Algo nuboso",
-      "observation_time": "2026-12-31T08:10:00Z",
-      "humidity": 75,
-      "wind_speed_kmh": 6.0,
+      "observation_time": "2026-12-31T09:10:00Z",
+      "humidity": 82,
+      "wind_speed_kmh": 7.0,
       "wind_direction_deg": 330,
       "visibility_m": 15000
     }
@@ -89,7 +89,7 @@
       "days": [
         {
           "date": "Jueves 31",
-          "min": "13",
+          "min": "7",
           "max": "23",
           "evening": "Claro",
           "extended": false,
@@ -163,7 +163,7 @@
       "days": [
         {
           "date": "Jueves 31",
-          "min": "14",
+          "min": "10",
           "max": "23",
           "evening": "Claro",
           "extended": false,
@@ -200,7 +200,7 @@
       "days": [
         {
           "date": "Jueves 31",
-          "min": "12",
+          "min": "11",
           "max": "25",
           "evening": "Claro",
           "extended": false,
